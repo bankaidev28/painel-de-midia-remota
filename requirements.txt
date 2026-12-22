@@ -1,0 +1,3 @@
+# GTK4/PyGObject devem ser instalados pelos pacotes do sistema.
+# O aplicativo usa apenas módulos da biblioteca padrão do Python além de PyGObject.
+PyGObject>=3.42

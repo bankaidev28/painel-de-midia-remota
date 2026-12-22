@@ -1,0 +1,12 @@
+[Unit]
+Description=Transmissão de áudio do Android para o Painel de Mídia Remota
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/painel-de-midia-remota-audio
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
